@@ -1,0 +1,53 @@
+{
+  "channels": [
+    {"name": "Работа IshBor", "user": "@ishbor", "region": "Ташкент / весь Узбекистан", "type": "Все вакансии", "subs": 417753, "note": "Самый крупный по TGStat. Размещение платное."},
+    {"name": "ISHTOP.UZ", "user": "", "region": "Весь Узбекистан", "type": "Все вакансии", "subs": 347400, "note": "Второй по размеру в TGStat. Username уточнить."},
+    {"name": "hh.uz", "user": "@headhunter_uz", "region": "Весь Узбекистан", "type": "Офис, компании", "subs": null, "note": "Официальный канал сайта hh.uz."},
+    {"name": "Rabota Uzbekistan", "user": "@rabotazilla", "region": "Ташкент", "type": "Все вакансии", "subs": null, "note": "Пишет, что опубликовал более 21 410 вакансий."},
+    {"name": "RABOTA.UZ", "user": "@rabota_uzbekistan", "region": "Ташкент / весь Узбекистан", "type": "Все вакансии", "subs": null, "note": "Связан с сайтом rabota.uz."},
+    {"name": "Ishkop", "user": "@ishkop_uz", "region": "Весь Узбекистан", "type": "Все вакансии", "subs": null, "note": "Канал сайта ishkop.uz."},
+    {"name": "CareerUz: Работа в Ташкенте", "user": "@CareerUz", "region": "Ташкент", "type": "Крупные компании", "subs": null, "note": ""},
+    {"name": "Кандидат.уз", "user": "@kandidat_uz", "region": "Весь Узбекистан", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "TashJob", "user": "@uzbekistanishborwork", "region": "Ташкент", "type": "Все вакансии", "subs": null, "note": "Делит вакансии по районам."},
+    {"name": "rabota uzb", "user": "@rabota_uz_ishbor", "region": "Весь Узбекистан", "type": "Все вакансии", "subs": null, "note": "На узбекском."},
+    {"name": "Ищу работу | Узбекистан", "user": "@ishqidirish_uz", "region": "Весь Узбекистан", "type": "Все вакансии", "subs": 8900, "note": ""},
+    {"name": "JobAgency uz", "user": "@jobagency_uz", "region": "Весь Узбекистан", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "ISHBOR VAKANSIYA UZ REKLAMA", "user": "@ishbor_vakansiya_uz_reklama", "region": "Весь Узбекистан", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "ISHBOR ⚒", "user": "@toshkent_ishbor_ishlar", "region": "Ташкент", "type": "Рабочие профессии", "subs": null, "note": ""},
+    {"name": "ISHBOR ishkerak", "user": "@ishbor_ishkerak_ishlar_vakansiya", "region": "Весь Узбекистан", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "Tez Ish bor Toshkent", "user": "@ishbor_vakansiya_rabota_tezish", "region": "Ташкент", "type": "Все вакансии", "subs": 1100, "note": "Очень активный: около 261 поста в неделю."},
+    {"name": "ISH BOR ISH KERAK", "user": "@Vakansiya_ish_biznes_marketing", "region": "Весь Узбекистан", "type": "Бизнес, маркетинг", "subs": null, "note": ""},
+    {"name": "Toshkent Ish kerak", "user": "@ish_bormi_toshkent_ish_kerak", "region": "Ташкент", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "ISH TOSHKENT", "user": "@Ish_Toshkent", "region": "Ташкент", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "Ish bor (несколько городов)", "user": "@ish_bor_uz_ish_qidirish", "region": "Ташкент, Самарканд, Андижан, Наманган, Фергана", "type": "Все вакансии", "subs": null, "note": "Ссылается на сайт ish-bor.uz."},
+    {"name": "Андижан Наманган Фергана", "user": "@ANDIJON_NAMANGAN_FARGONA0", "region": "Ферганская долина", "type": "Все вакансии", "subs": 5300, "note": "Водители, продавцы, стройка, офис."},
+    {"name": "FARG'ONA ISH BOR", "user": "@fargona_ish_bor_rabota_vakansiya", "region": "Фергана", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "Ishbor Namangan", "user": "@NAMANGANISHBORUZ", "region": "Наманган", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "Namangan ish bor kerak", "user": "@namangan_ish_bor_kerak_rabota_uz", "region": "Наманган", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "ish bor Andijon Namangan", "user": "@ish_bor_andijon_namangan", "region": "Андижан, Наманган", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "Навоий иш", "user": "@navoiyishrabota", "region": "Навои", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "Работа в Алмалыке", "user": "@RabotaAlmalyk", "region": "Алмалык", "type": "Все вакансии", "subs": null, "note": ""},
+    {"name": "Mehnat.uz", "user": "@ish_bor_vakansiyalaruz", "region": "Весь Узбекистан", "type": "Госвакансии", "subs": null, "note": "Официальные вакансии со сроками и ссылками."},
+    {"name": "UzDev Jobs", "user": "@uzdev_jobs", "region": "Весь Узбекистан", "type": "IT", "subs": null, "note": "Только для жителей Узбекистана."},
+    {"name": "Doda | Бухгалтерия и Юриспруденция", "user": "", "region": "Весь Узбекистан", "type": "Бухгалтерия, юристы", "subs": null, "note": "Username уточнить."},
+    {"name": "usluga_ish", "user": "@usluga_ish", "region": "Весь Узбекистан", "type": "Услуги, подработка", "subs": null, "note": ""},
+    {"name": "TMC Career Center", "user": "@tmcicareer", "region": "Ташкент", "type": "Карьера, студенты", "subs": null, "note": "Больше про карьеру, чем вакансии."}
+  ],
+  "sites": [
+    {"name": "hh.uz", "url": "https://hh.uz", "kind": "Сайт вакансий", "who": "Офис, компании, специалисты", "note": "Лидер: около 385 тыс. визитов в месяц (Semrush, июнь 2025)."},
+    {"name": "olx.uz", "url": "https://www.olx.uz", "kind": "Доска объявлений", "who": "Простая работа: продавцы, водители, рабочие", "note": "Раздел «Работа». Очень много объявлений по регионам."},
+    {"name": "ishkop.uz", "url": "https://ishkop.uz", "kind": "Сайт вакансий", "who": "Все сферы", "note": "В топе поиска Google вместе с hh.uz."},
+    {"name": "uzjobs.uz", "url": "https://uzjobs.uz", "kind": "Сайт вакансий", "who": "Все сферы", "note": "Есть резюме и курсы."},
+    {"name": "rabota.uz", "url": "https://rabota.uz", "kind": "Сайт вакансий", "who": "Все сферы", "note": "Есть свой Telegram-канал."},
+    {"name": "jobhunt.uz", "url": "https://jobhunt.uz", "kind": "Сайт вакансий", "who": "Все сферы", "note": ""},
+    {"name": "staff.uz", "url": "https://staff.uz", "kind": "Сайт вакансий", "who": "Все сферы", "note": ""},
+    {"name": "ish-bor.uz", "url": "https://ish-bor.uz", "kind": "Сайт вакансий", "who": "Регионы", "note": "Связан с каналами «Ish bor»."},
+    {"name": "gorodrabot.uz", "url": "https://gorodrabot.uz", "kind": "Агрегатор", "who": "Все сферы", "note": "Сам собирает вакансии с других сайтов."}
+  ],
+  "catalogs": [
+    {"name": "TGStat — Узбекистан, Карьера", "url": "https://uz.tgstat.com/en/career", "use": "Список каналов с работой, отсортированный по подписчикам."},
+    {"name": "TgJob.uz", "url": "https://tgjob.uz/ru/", "use": "Каталог только каналов с вакансиями. Видно, сколько постов в неделю."},
+    {"name": "Telemetr.io", "url": "https://telemetr.io", "use": "Статистика любого канала: подписчики, рост, просмотры."},
+    {"name": "Tgrm.su — Работа и вакансии", "url": "https://tgrm.su/uz/work/", "use": "Список каналов и цены на рекламу в них."}
+  ]
+}

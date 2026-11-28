@@ -1,0 +1,181 @@
+<title>Ish Kanal UZ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;700&display=swap">
+<style>
+/* Layout: one narrow working column, summary strip, then sections of tables that scroll sideways on phones */
+:root {
+  --bg: #f5f8f8; --surface: #ffffff; --fg: #14211f; --muted: #5b6b68; --line: #dce5e3;
+  --accent: #0b7a75; --accent-soft: #e0f1ef; --warn: #9a5b00; --warn-soft: #fbefd9;
+  --display: "Unbounded", "Onest", system-ui, sans-serif;
+  --body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1716; --surface: #16211f; --fg: #e4eeec; --muted: #93a6a2; --line: #26332f;
+  --accent: #4cc3bb; --accent-soft: #163a37; --warn: #f0b45a; --warn-soft: #3a2d16; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1716; --surface: #16211f; --fg: #e4eeec; --muted: #93a6a2; --line: #26332f;
+  --accent: #4cc3bb; --accent-soft: #163a37; --warn: #f0b45a; --warn-soft: #3a2d16; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5 }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 32px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 40px }
+h1, h2 { font-family: var(--display); text-wrap: balance; margin: 0 }
+h1 { font-size: clamp(26px, 5vw, 38px); font-weight: 700; letter-spacing: -0.01em }
+h2 { font-size: 20px; font-weight: 500 }
+.eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 600 }
+.lead { color: var(--muted); max-width: 65ch; margin: 8px 0 0 }
+header { display: grid; gap: 6px }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 20px }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px }
+.stat b { display: block; font-family: var(--display); font-size: 26px; font-weight: 500; font-variant-numeric: tabular-nums }
+.stat span { color: var(--muted); font-size: 13px }
+section { display: grid; gap: 14px; min-width: 0 }
+.sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+input[type=search] { font: inherit; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--fg); min-width: 0; width: 240px; max-width: 100% }
+input[type=search]:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.chips { display: flex; flex-wrap: wrap; gap: 6px }
+.chip { font: inherit; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--fg); cursor: pointer }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg) }
+.table-box { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px }
+table { border-collapse: collapse; width: 100%; min-width: 720px }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; background: var(--bg) }
+tr:last-child td { border-bottom: 0 }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right }
+th.num { text-align: right }
+td .user { color: var(--accent); text-decoration: none; font-weight: 500 }
+td .user:hover { text-decoration: underline }
+.tag { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); white-space: nowrap }
+.tag.warn { background: var(--warn-soft); color: var(--warn) }
+.muted { color: var(--muted) }
+.count { color: var(--muted); font-size: 13px }
+.gaps { display: flex; flex-wrap: wrap; gap: 8px }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 4px; min-width: 0 }
+.card a { color: var(--accent); font-weight: 600; text-decoration: none }
+.card p { margin: 0; color: var(--muted); font-size: 14px }
+ol.steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; max-width: 70ch }
+.note { background: var(--warn-soft); color: var(--fg); border-radius: 10px; padding: 14px 16px; max-width: 75ch }
+.note b { color: var(--warn) }
+footer { color: var(--muted); font-size: 13px }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Мой проект · Telegram-канал вакансий</div>
+    <h1>Ish Kanal UZ</h1>
+    <p class="lead">Канал с вакансиями по всему Узбекистану и бот, который присылает каждому человеку только подходящую ему работу. Здесь собрано, откуда брать вакансии.</p>
+    <div class="stats">
+      <div class="stat"><b id="s-ch">0</b><span>каналов-источников найдено</span></div>
+      <div class="stat"><b id="s-site">0</b><span>сайтов с вакансиями</span></div>
+      <div class="stat"><b>417&nbsp;753</b><span>подписчиков у самого крупного канала</span></div>
+      <div class="stat"><b>≈124&nbsp;000</b><span>всех Telegram-каналов в Узбекистане</span></div>
+    </div>
+  </header>
+
+  <section>
+    <div class="sec-head">
+      <div>
+        <h2>Telegram-каналы с вакансиями</h2>
+        <div class="count" id="ch-count"></div>
+      </div>
+      <div class="tools">
+        <label for="q" class="muted" style="font-size:13px">Поиск</label>
+        <input type="search" id="q" placeholder="Город, название, сфера">
+      </div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Фильтр по региону"></div>
+    <div class="table-box">
+      <table>
+        <thead><tr><th>Канал</th><th>Регион</th><th>Сфера</th><th class="num">Подписчики</th><th>Заметка</th></tr></thead>
+        <tbody id="ch-body"></tbody>
+      </table>
+    </div>
+    <p class="muted" style="margin:0;font-size:13px">«Проверить» значит, что число подписчиков в открытых данных не нашлось. Его надо посмотреть в самом канале или в TGStat.</p>
+  </section>
+
+  <section>
+    <h2>Каких регионов пока не хватает</h2>
+    <p class="lead" style="margin:0">Для этих областей своих каналов пока не нашёл. Их надо поискать отдельно, чтобы покрыть весь Узбекистан.</p>
+    <div class="gaps" id="gaps"></div>
+  </section>
+
+  <section>
+    <h2>Сайты с вакансиями</h2>
+    <div class="table-box">
+      <table>
+        <thead><tr><th>Сайт</th><th>Тип</th><th>Для кого</th><th>Заметка</th></tr></thead>
+        <tbody id="site-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Где проверять и считать каналы</h2>
+    <div class="cards" id="cat"></div>
+  </section>
+
+  <section>
+    <h2>Что делаем дальше</h2>
+    <ol class="steps">
+      <li>Проверить каждый канал из таблицы: живой ли он и сколько вакансий выходит в неделю.</li>
+      <li>Найти каналы для регионов, которых не хватает.</li>
+      <li>Выбрать 30–50 лучших источников для старта.</li>
+      <li>Сделать сервер, который собирает вакансии, убирает повторы и мусор.</li>
+      <li>Сделать бота: человек выбирает город и сферу, бот присылает ему подходящие вакансии.</li>
+    </ol>
+    <div class="note"><b>Важно.</b> Правительство предупреждало о неофициальных каналах вроде «работа за границей» и «мигрант», где бывают мошенники. В нашем канале нужен фильтр от вакансий, где просят деньги заранее.</div>
+  </section>
+
+  <footer>Данные собраны 28 ноября 2026 из открытых источников: TGStat, TgJob.uz, Telemetr, Semrush, Ahrefs. Числа подписчиков могут устареть.</footer>
+</div>
+
+<script>
+const DATA = __DATA__;
+const REGIONS = ["Все", "Весь Узбекистан", "Ташкент", "Ферганская долина", "Другие города"];
+const VALLEY = ["Фергана", "Андижан", "Наманган", "долина"];
+function group(r) {
+  if (VALLEY.some(v => r.includes(v))) return "Ферганская долина";
+  if (r.includes("весь") || r.includes("Весь")) return r.startsWith("Ташкент") ? "Ташкент" : "Весь Узбекистан";
+  if (r.startsWith("Ташкент")) return "Ташкент";
+  return "Другие города";
+}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = n => n == null ? '<span class="tag warn">проверить</span>' : n.toLocaleString("ru-RU");
+let region = "Все";
+const chips = document.getElementById("chips");
+REGIONS.forEach(r => {
+  const b = document.createElement("button");
+  b.className = "chip"; b.type = "button"; b.textContent = r; b.setAttribute("aria-pressed", r === region);
+  b.onclick = () => { region = r; [...chips.children].forEach(c => c.setAttribute("aria-pressed", c === b)); render(); };
+  chips.appendChild(b);
+});
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const rows = DATA.channels
+    .filter(c => region === "Все" || group(c.region) === region)
+    .filter(c => !q || [c.name, c.user, c.region, c.type, c.note].join(" ").toLowerCase().includes(q))
+    .sort((a, b) => (b.subs ?? -1) - (a.subs ?? -1));
+  document.getElementById("ch-body").innerHTML = rows.map(c => {
+    const u = c.user ? `<a class="user" href="https://t.me/${esc(c.user.slice(1))}" target="_blank" rel="noopener">${esc(c.user)}</a>` : '<span class="tag warn">username уточнить</span>';
+    return `<tr><td><div>${esc(c.name)}</div>${u}</td><td>${esc(c.region)}</td><td><span class="tag">${esc(c.type)}</span></td><td class="num">${fmt(c.subs)}</td><td class="muted">${esc(c.note)}</td></tr>`;
+  }).join("") || '<tr><td colspan="5" class="muted">Ничего не найдено. Попробуйте другой город или сбросьте фильтр.</td></tr>';
+  document.getElementById("ch-count").textContent = `Показано ${rows.length} из ${DATA.channels.length}`;
+}
+document.getElementById("q").addEventListener("input", render);
+document.getElementById("s-ch").textContent = DATA.channels.length;
+document.getElementById("s-site").textContent = DATA.sites.length;
+document.getElementById("site-body").innerHTML = DATA.sites.map(s =>
+  `<tr><td><a class="user" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${esc(s.kind)}</td><td>${esc(s.who)}</td><td class="muted">${esc(s.note)}</td></tr>`).join("");
+document.getElementById("cat").innerHTML = DATA.catalogs.map(c =>
+  `<div class="card"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a><p>${esc(c.use)}</p></div>`).join("");
+document.getElementById("gaps").innerHTML = ["Самарканд", "Бухара", "Хорезм", "Каракалпакстан", "Кашкадарья", "Сурхандарья", "Джизак", "Сырдарья", "Ташкентская область"]
+  .map(g => `<span class="tag warn">${g}</span>`).join("");
+render();
+</script>
